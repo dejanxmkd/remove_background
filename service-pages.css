@@ -38,3 +38,6 @@
 .service-features{gap:16px}
 .service-form{padding:24px}
 }
+
+/* Explicit section heading color, matching the black Dashboard titles. */
+.service-content #serviceFeatures{color:#000!important;}
