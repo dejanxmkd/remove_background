@@ -41,3 +41,69 @@
 
 /* Explicit section heading color, matching the black Dashboard titles. */
 .service-content #serviceFeatures{color:#000!important;}
+
+/* Purple brand treatment from Dashboard V2. Same CTA component and type scale. */
+.service-hero{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:#6633cc;
+  border-bottom:0;
+  color:#fff;
+}
+.service-hero::before,.service-hero::after{
+  content:"";
+  display:block;
+  position:absolute;
+  z-index:-1;
+  border-radius:50%;
+  pointer-events:none;
+}
+.service-hero::before{
+  width:clamp(280px,43vw,660px);
+  aspect-ratio:1;
+  height:auto;
+  right:clamp(-300px,-17vw,-100px);
+  top:clamp(-380px,-24vw,-145px);
+  background:rgba(214,196,255,.22);
+}
+.service-hero::after{
+  width:clamp(240px,36vw,580px);
+  aspect-ratio:1;
+  height:auto;
+  left:clamp(-340px,-23vw,-145px);
+  bottom:clamp(-420px,-31vw,-195px);
+  background:rgba(213,191,255,.17);
+}
+.service-hero .service-container{position:relative;z-index:1}
+.service-hero h1{color:#fff}
+.service-hero p{color:rgba(255,255,255,.83)}
+.service-hero .service-kicker{
+  color:#fff;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.22);
+}
+.service-hero .service-cta{
+  background:#5525b5;
+  border-color:#5525b5;
+  color:#fff;
+}
+.service-hero .service-cta:hover{background:#451c99;border-color:#451c99}
+.service-hero .service-cta:focus-visible{outline-color:#fff}
+.service-content{
+  background:#fff;
+  border-bottom:1px solid #e8e9ed;
+}
+.service-feature{background:#f8f9fa}
+.service-contact{
+  background:#f6f3fc;
+  border-top:0;
+}
+.service-contact .service-kicker{background:#ebe3f8;color:#6633cc}
+.service-form{background:#fff;border-color:#e9e2f4}
+.service-nav{background:#fff}
+.service-footer{background:#f6f3fc;border-top:1px solid #e7deef}
+@media(max-width:800px){
+  .service-hero::before{right:-170px;top:-180px}
+  .service-hero::after{left:-190px;bottom:-210px}
+}
