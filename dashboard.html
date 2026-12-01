@@ -2420,6 +2420,30 @@ body.dashboard-minimal.td-login-menu-open .site-header .shopping-nav-controls{po
 body.dashboard-minimal.td-login-menu-open #mobileMenuToggle{position:relative!important;z-index:2801!important;display:inline-flex!important;visibility:visible!important;opacity:1!important;color:#fff!important;pointer-events:auto!important;}
 body.dashboard-minimal.td-login-menu-open #mobileMenuToggle .mobile-menu-close-icon{display:block!important;visibility:visible!important;opacity:1!important;stroke:#fff!important;width:24px!important;height:24px!important;}
 </style>
+<style id="td-dashboard-services">
+/* Business service promotions; scoped to the new section only. */
+.td-service-promos{padding:32px 0 64px;background:#fff;color:#161420}
+.td-service-promos-inner{width:min(1440px,calc(100% - 96px));margin:0 auto}
+.td-service-promos-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin:0 0 24px}
+.td-service-promos-eyebrow{display:block;color:#6633cc;text-transform:uppercase;font:800 12px/1.3 var(--font);letter-spacing:.07em;margin:0 0 10px}
+.td-service-promos-title{margin:0;font:900 clamp(28px,2.7vw,39px)/1.08 var(--font);letter-spacing:-.04em;color:#15121d}
+.td-service-promos-intro{max-width:340px;margin:0;color:#6b6474;font:500 13px/1.65 var(--font)}
+.td-service-promos-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.td-service-promo{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;min-width:0;min-height:320px;overflow:hidden;padding:38px;border-radius:20px;text-decoration:none!important;transition:transform .28s cubic-bezier(.16,1,.3,1),box-shadow .28s ease}
+.td-service-promo:hover{transform:translateY(-3px);box-shadow:0 16px 46px #1a0e3c1b}
+.td-service-promo-print{background:#170d39;color:#fff}
+.td-service-promo-pos{background:#6633cc;color:#fff}
+.td-service-promo:after{content:"";position:absolute;z-index:-1;width:310px;height:310px;border:60px solid #ffffff17;border-radius:50%;right:-110px;top:-115px;pointer-events:none}
+.td-service-promo-pos:after{right:-55px;top:75px;border-width:76px;border-color:#fff1}
+.td-service-promo-tag{display:inline-flex;align-self:start;padding:9px 13px;border:1px solid #ffffff55;border-radius:100px;color:#fff;font:800 10px/1.1 var(--font);letter-spacing:.08em;text-transform:uppercase}
+.td-service-promo h3{max-width:440px;margin:30px 0 12px;color:#fff;font:900 clamp(27px,2.5vw,39px)/1.08 var(--font);letter-spacing:-.045em}
+.td-service-promo p{max-width:350px;margin:0 0 30px;color:#ffffffc9;font:500 13px/1.65 var(--font)}
+.td-service-promo-action{display:inline-flex;align-items:center;justify-content:space-between;gap:16px;align-self:start;font:800 12px/1.3 var(--font);color:#fff}
+.td-service-promo-action svg{width:37px;height:37px;padding:10px;border:1px solid #ffffff66;border-radius:50%;transition:transform .2s}
+.td-service-promo:hover .td-service-promo-action svg{transform:translateX(4px)}
+.td-service-promo:focus-visible{outline:3px solid #c3a6ff;outline-offset:3px}
+@media(max-width:760px){.td-service-promos{padding:32px 0 48px}.td-service-promos-inner{width:calc(100% - 36px)}.td-service-promos-heading{display:block}.td-service-promos-intro{margin:12px 0 0}.td-service-promos-grid{grid-template-columns:1fr;gap:16px}.td-service-promo{padding:28px;min-height:280px}.td-service-promo h3{font-size:30px}}
+</style>
 </head>
 <body data-auth-preview="true" class="dashboard-minimal dashboard-v2">
 <header class="site-header" id="top">
@@ -2716,6 +2740,21 @@ body.dashboard-minimal.td-login-menu-open #mobileMenuToggle .mobile-menu-close-i
     </article>
   </div>
 </nav>
+<section class="td-service-promos" aria-labelledby="tdServicePromosTitle">
+  <div class="td-service-promos-inner">
+    <div class="td-service-promos-heading"><div><span class="td-service-promos-eyebrow">MORE FOR YOUR BUSINESS</span><h2 class="td-service-promos-title" id="tdServicePromosTitle">GROW WITH TRUE DISTRIBUTORS</h2></div><p class="td-service-promos-intro">Explore additional services for your store. Our team is here to help you get started.</p></div>
+    <div class="td-service-promos-grid">
+      <a class="td-service-promo td-service-promo-print" href="./true-print-shop.html" aria-label="Explore True Print Shop services">
+        <span class="td-service-promo-tag">TRUE PRINT SHOP</span>
+        <div><h3>YOUR BRAND.<br>YOUR WAY.</h3><p>Explore custom print solutions and materials for your business.</p><span class="td-service-promo-action">EXPLORE PRINT SHOP <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></div>
+      </a>
+      <a class="td-service-promo td-service-promo-pos" href="./pos-processing.html" aria-label="Explore POS and payment processing services">
+        <span class="td-service-promo-tag">POS &amp; PROCESSING</span>
+        <div><h3>BETTER CHECKOUT.<br>MORE POSSIBILITIES.</h3><p>Discover point-of-sale and payment processing services for your store.</p><span class="td-service-promo-action">EXPLORE POS SERVICES <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></div>
+      </a>
+    </div>
+  </div>
+</section>
 <footer class="site-footer" aria-label="Footer"><div class="footer-inner"><div class="footer-columns"><div class="footer-column"><h2>WE ACCEPT</h2><ul><li>American Express</li><li>Apple Pay</li><li>Diners Club</li><li>Discover</li><li>Google Pay</li><li>Mastercard</li><li>Shop Pay</li><li>Visa</li></ul></div><div class="footer-column"><h2>SUPPORT</h2><ul><li>Help</li><li>Privacy Policy</li><li>Terms &amp; Conditions</li></ul></div><div class="footer-column"><h2>SOCIAL MEDIA</h2><ul><li>Facebook</li><li>Instagram</li><li>YouTube</li></ul></div></div><div class="footer-bottom">Copyright © 2026 True Distributors. All rights reserved.</div></div></footer>
 <script>
 /* Dashboard header. Existing storefront UI styles, no Quick Shop or burger. */
