@@ -2415,10 +2415,44 @@ body.dashboard-minimal .dv-category-nav.can-scroll-left .dv-cat-scroll-wrap::bef
 }
 </style>
 <style id="dashboard-v2-menu-close-fix">
-body.dashboard-minimal.td-login-menu-open .site-header .site-nav,
-body.dashboard-minimal.td-login-menu-open .site-header .shopping-nav-controls{position:relative!important;z-index:2800!important;overflow:visible!important;}
-body.dashboard-minimal.td-login-menu-open #mobileMenuToggle{position:relative!important;z-index:2801!important;display:inline-flex!important;visibility:visible!important;opacity:1!important;color:#fff!important;pointer-events:auto!important;}
-body.dashboard-minimal.td-login-menu-open #mobileMenuToggle .mobile-menu-close-icon{display:block!important;visibility:visible!important;opacity:1!important;stroke:#fff!important;width:24px!important;height:24px!important;}
+/* The Dashboard's white header !important rule must not bleed into the
+   full-screen purple navigation state. Keep the existing header geometry. */
+body.dashboard-minimal.td-login-menu-open > header.site-header,
+body.dashboard-minimal.td-login-menu-open > header.site-header > nav.site-nav{
+  background:#6633cc!important;
+  border-color:transparent!important;
+  box-shadow:none!important;
+}
+body.dashboard-minimal.td-login-menu-open > header.site-header > nav.site-nav,
+body.dashboard-minimal.td-login-menu-open .site-header .shopping-nav-controls{
+  position:relative!important;
+  z-index:2800!important;
+  overflow:visible!important;
+}
+body.dashboard-minimal.td-login-menu-open #mobileMenuToggle{
+  position:relative!important;
+  z-index:2801!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  visibility:visible!important;
+  opacity:1!important;
+  color:#fff!important;
+  background:transparent!important;
+  pointer-events:auto!important;
+}
+body.dashboard-minimal.td-login-menu-open #mobileMenuToggle .mobile-menu-open-icon{
+  display:none!important;
+}
+body.dashboard-minimal.td-login-menu-open #mobileMenuToggle .mobile-menu-close-icon{
+  display:block!important;
+  visibility:visible!important;
+  opacity:1!important;
+  stroke:currentColor!important;
+  width:24px!important;
+  height:24px!important;
+  flex:0 0 24px!important;
+}
 </style>
 <style id="td-dashboard-services">
 /* Business service cards use the Dashboard's existing Categories/Brands
